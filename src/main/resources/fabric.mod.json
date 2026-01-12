@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "wordcraft",
+	"version": "${version}",
+	"name": "WordCraft",
+	"description": "Right-click the word generator, preview pixel letters, and place them in the world.",
+	"authors": [
+		"Youjiben"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/wordcraft/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.wordcraft.WordCraftMod"
+		],
+		"client": [
+			"com.wordcraft.WordCraftClient"
+		]
+	},
+	"mixins": [],
+	"depends": {
+		"fabricloader": ">=0.18.2",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
